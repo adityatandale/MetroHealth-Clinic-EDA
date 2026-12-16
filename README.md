@@ -78,7 +78,7 @@ pip install -r requirements.txt
 The supplied dataset is already included in `datasets/clinic_appointments.csv`.
 
 ```bash
-python analysis.py
+python main.py
 ```
 
 ## Expected outputs
